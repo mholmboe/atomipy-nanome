@@ -9,6 +9,7 @@ import atomipy as ap
 from atomipy.gromacs.runner import stage_minff
 
 from .pdb import to_pdb
+from .slab import MAX_LAYERS, MAX_VACUUM, build_slab, parse_miller
 
 _ATOMIPY_DIR = os.path.dirname(ap.__file__)
 _UNIT_CELLS = os.path.join(_ATOMIPY_DIR, "structures", "minerals", "UC_conf")
@@ -76,9 +77,21 @@ def _topology_zip(atoms, box, pdb_text, path):
     return path
 
 
+def _count_bonds(atoms, box):
+    return len(ap.bond_angle(atoms, box)[1])
+
+
 def build_mineral(mineral="kaolinite", nx=4, ny=2, nz=1, water_thickness=0.0,
-                  topology_path=None):
-    """Build a periodic mineral slab, optionally with a water layer above it.
+                  topology_path=None, miller=None, layers=1, vacuum=20.0):
+    """Build a periodic mineral cell or an (hkl) slab, optionally with water.
+
+    With `miller` set, the unit cell is reoriented so (hkl) faces z, stacked
+    `layers` times and given `vacuum` Angstrom of empty space (0 keeps it
+    periodic along z). `nx` and `ny` then repeat the slab in its own plane.
+    Without `miller`, `layers` and `vacuum` are ignored.
+
+    No topology is written for a surface that cuts bonds, since such a surface
+    still needs termination.
 
     Returns a dict with `pdb` (text), `summary` (dict) and `topology_zip` (path or None).
     """
@@ -92,13 +105,34 @@ def build_mineral(mineral="kaolinite", nx=4, ny=2, nz=1, water_thickness=0.0,
     if not 0.0 <= water_thickness <= MAX_WATER_THICKNESS:
         raise ValueError(f"water_thickness must be between 0 and {MAX_WATER_THICKNESS} Angstrom")
 
+    hkl = None
+    if miller is not None and str(miller).strip():
+        hkl = parse_miller(miller)
+        layers, vacuum = int(layers), float(vacuum)
+        if not 1 <= layers <= MAX_LAYERS:
+            raise ValueError(f"layers must be between 1 and {MAX_LAYERS}")
+        if not 0.0 <= vacuum <= MAX_VACUUM:
+            raise ValueError(f"vacuum must be between 0 and {MAX_VACUUM} Angstrom")
+        if replicas[2] != 1:
+            raise ValueError("nz must be 1 for a slab; use layers to make it thicker")
+
     log = io.StringIO()
+    warnings_found = []
+    cut_bonds = 0
     with contextlib.redirect_stdout(log), contextlib.redirect_stderr(log):
         atoms, box = ap.import_auto(os.path.join(_UNIT_CELLS, MINERALS[key]))[:2]
         estimate = len(atoms) * replicas[0] * replicas[1] * replicas[2]
+        if hkl:
+            estimate *= layers
         if estimate > MAX_ATOMS:
             raise ValueError(f"{estimate} atoms requested; the limit is {MAX_ATOMS}")
+        if hkl:
+            bulk, bulk_box = build_slab(atoms, box, hkl, layers, 0.0)
+            atoms, box = build_slab(atoms, box, hkl, layers, vacuum)
         atoms, box = ap.replicate_system(atoms, box, replicate=replicas)[:2]
+        if hkl and vacuum > 0:
+            bulk, bulk_box = ap.replicate_system(bulk, bulk_box, replicate=replicas)[:2]
+            cut_bonds = max(0, _count_bonds(bulk, bulk_box) - _count_bonds(atoms, box))
         atoms = ap.minff(atoms, box)
         mineral_atoms = len(atoms)
         charge = sum(a["charge"] for a in atoms)
@@ -122,7 +156,16 @@ def build_mineral(mineral="kaolinite", nx=4, ny=2, nz=1, water_thickness=0.0,
         if len(cell) == 3:
             cell += [90.0, 90.0, 90.0]
         pdb_text = to_pdb(atoms, cell, bonds)
-        zip_path = _topology_zip(atoms, box, pdb_text, topology_path) if topology_path else None
+        if cut_bonds:
+            warnings_found.append(
+                f"this surface cuts {cut_bonds} bonds; it needs termination "
+                "(for example protonation) before simulation, so atom types and "
+                "charges are provisional and no topology was written")
+        if abs(charge) > 0.01:
+            warnings_found.append(f"the mineral carries a net charge of {charge:.3f} e")
+        usable = not warnings_found
+        zip_path = (_topology_zip(atoms, box, pdb_text, topology_path)
+                    if topology_path and usable else None)
 
     return {
         "pdb": pdb_text,
@@ -130,6 +173,11 @@ def build_mineral(mineral="kaolinite", nx=4, ny=2, nz=1, water_thickness=0.0,
         "summary": {
             "mineral": key,
             "replicas": replicas,
+            "miller": list(hkl) if hkl else None,
+            "layers": layers if hkl else None,
+            "vacuum_angstrom": vacuum if hkl else None,
+            "cut_bonds": cut_bonds,
+            "warnings": warnings_found,
             "atoms": len(atoms),
             "mineral_atoms": mineral_atoms,
             "water_molecules": n_water,

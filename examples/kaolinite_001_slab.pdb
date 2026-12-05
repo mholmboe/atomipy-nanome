@@ -1,0 +1,1121 @@
+REMARK   Built with atomipy (atomipy-nanome)
+CRYST1   20.616   17.884   32.383  90.00  90.00  89.80 P 1           1
+HETATM    1  Alo MIN A   1       0.357   4.298  13.320  1.00  0.00          AL
+HETATM    2  Alo MIN A   1       2.947   2.798  13.320  1.00  0.00          AL
+HETATM    3  Alo MIN A   1       0.387   7.268  13.320  1.00  0.00          AL
+HETATM    4  Alo MIN A   1       2.947   8.768  13.320  1.00  0.00          AL
+HETATM    5  Sit MIN A   1       4.677   2.978  10.650  1.00  0.00          SI
+HETATM    6  Sit MIN A   1       2.187   1.438  10.670  1.00  0.00          SI
+HETATM    7  Sit MIN A   1      -0.373   5.908  10.670  1.00  0.00          SI
+HETATM    8  Sit MIN A   1       2.117   7.448  10.650  1.00  0.00          SI
+HETATM    9  Ob  MIN A   1      -0.233   4.438  10.000  1.00  0.00           O
+HETATM   10  Ob  MIN A   1       0.747   2.008  10.210  1.00  0.00           O
+HETATM   11  Ob  MIN A   1       0.787   6.798  10.010  1.00  0.00           O
+HETATM   12  Ob  MIN A   1       3.347   2.328  10.010  1.00  0.00           O
+HETATM   13  Ob  MIN A   1       3.337   6.478  10.210  1.00  0.00           O
+HETATM   14  Ob  MIN A   1       2.327  -0.032  10.000  1.00  0.00           O
+HETATM   15  Op  MIN A   1      -0.593   3.008  12.260  1.00  0.00           O
+HETATM   16  Op  MIN A   1      -0.263   5.788  12.270  1.00  0.00           O
+HETATM   17  Op  MIN A   1       2.297   1.318  12.270  1.00  0.00           O
+HETATM   18  Op  MIN A   1       1.997   7.478  12.260  1.00  0.00           O
+HETATM   19  Oh  MIN A   1      -0.593   8.568  12.320  1.00  0.00           O
+HETATM   20  Oh  MIN A   1       3.537   1.308  14.330  1.00  0.00           O
+HETATM   21  Oh  MIN A   1      -1.203   4.048  14.310  1.00  0.00           O
+HETATM   22  Oh  MIN A   1      -1.203   7.498  14.340  1.00  0.00           O
+HETATM   23  Oh  MIN A   1       1.367   3.028  14.340  1.00  0.00           O
+HETATM   24  Oh  MIN A   1       1.387   8.518  14.310  1.00  0.00           O
+HETATM   25  Oh  MIN A   1       0.977   5.778  14.330  1.00  0.00           O
+HETATM   26  Oh  MIN A   1       1.977   4.098  12.320  1.00  0.00           O
+HETATM   27  H   MIN A   1      -0.133   0.458  12.320  1.00  0.00           H
+HETATM   28  H   MIN A   1      -1.353   1.258  15.250  1.00  0.00           H
+HETATM   29  H   MIN A   1      -1.453   4.308  15.200  1.00  0.00           H
+HETATM   30  H   MIN A   1       1.117   2.618  15.180  1.00  0.00           H
+HETATM   31  H   MIN A   1      -1.443   7.088  15.180  1.00  0.00           H
+HETATM   32  H   MIN A   1       1.107  -0.162  15.200  1.00  0.00           H
+HETATM   33  H   MIN A   1       1.247   5.728  15.250  1.00  0.00           H
+HETATM   34  H   MIN A   1       2.457   4.928  12.320  1.00  0.00           H
+HETATM   35  Alo MIN A   1      -1.562   4.056  20.453  1.00  0.00          AL
+HETATM   36  Alo MIN A   1       1.028   2.556  20.453  1.00  0.00          AL
+HETATM   37  Alo MIN A   1      -1.532   7.026  20.453  1.00  0.00          AL
+HETATM   38  Alo MIN A   1       1.028   8.526  20.453  1.00  0.00          AL
+HETATM   39  Sit MIN A   1       2.757   2.736  17.783  1.00  0.00          SI
+HETATM   40  Sit MIN A   1       0.268   1.196  17.803  1.00  0.00          SI
+HETATM   41  Sit MIN A   1      -2.292   5.666  17.803  1.00  0.00          SI
+HETATM   42  Sit MIN A   1       0.198   7.206  17.783  1.00  0.00          SI
+HETATM   43  Ob  MIN A   1      -2.152   4.196  17.133  1.00  0.00           O
+HETATM   44  Ob  MIN A   1      -1.173   1.766  17.343  1.00  0.00           O
+HETATM   45  Ob  MIN A   1      -1.133   6.556  17.143  1.00  0.00           O
+HETATM   46  Ob  MIN A   1       1.427   2.086  17.143  1.00  0.00           O
+HETATM   47  Ob  MIN A   1       1.417   6.236  17.343  1.00  0.00           O
+HETATM   48  Ob  MIN A   1       0.407  -0.274  17.133  1.00  0.00           O
+HETATM   49  Op  MIN A   1      -2.513   2.766  19.393  1.00  0.00           O
+HETATM   50  Op  MIN A   1      -2.183   5.546  19.403  1.00  0.00           O
+HETATM   51  Op  MIN A   1       0.378   1.076  19.403  1.00  0.00           O
+HETATM   52  Op  MIN A   1       0.077   7.236  19.393  1.00  0.00           O
+HETATM   53  Oh  MIN A   1      -2.513   8.326  19.453  1.00  0.00           O
+HETATM   54  Oh  MIN A   1       1.617   1.066  21.463  1.00  0.00           O
+HETATM   55  Oh  MIN A   1      -3.123   3.806  21.443  1.00  0.00           O
+HETATM   56  Oh  MIN A   1      -3.123   7.256  21.473  1.00  0.00           O
+HETATM   57  Oh  MIN A   1      -0.552   2.786  21.473  1.00  0.00           O
+HETATM   58  Oh  MIN A   1      -0.532   8.276  21.443  1.00  0.00           O
+HETATM   59  Oh  MIN A   1      -0.943   5.536  21.463  1.00  0.00           O
+HETATM   60  Oh  MIN A   1       0.058   3.856  19.453  1.00  0.00           O
+HETATM   61  H   MIN A   1      -2.053   0.216  19.453  1.00  0.00           H
+HETATM   62  H   MIN A   1      -3.272   1.016  22.383  1.00  0.00           H
+HETATM   63  H   MIN A   1      -3.373   4.066  22.333  1.00  0.00           H
+HETATM   64  H   MIN A   1      -0.802   2.376  22.313  1.00  0.00           H
+HETATM   65  H   MIN A   1      -3.362   6.846  22.313  1.00  0.00           H
+HETATM   66  H   MIN A   1      -0.812  -0.404  22.333  1.00  0.00           H
+HETATM   67  H   MIN A   1      -0.672   5.486  22.383  1.00  0.00           H
+HETATM   68  H   MIN A   1       0.537   4.686  19.453  1.00  0.00           H
+HETATM   69  Alo MIN A   1       5.511   4.298  13.320  1.00  0.00          AL
+HETATM   70  Alo MIN A   1       8.101   2.798  13.320  1.00  0.00          AL
+HETATM   71  Alo MIN A   1       5.541   7.268  13.320  1.00  0.00          AL
+HETATM   72  Alo MIN A   1       8.101   8.768  13.320  1.00  0.00          AL
+HETATM   73  Sit MIN A   1       9.831   2.978  10.650  1.00  0.00          SI
+HETATM   74  Sit MIN A   1       7.341   1.438  10.670  1.00  0.00          SI
+HETATM   75  Sit MIN A   1       4.781   5.908  10.670  1.00  0.00          SI
+HETATM   76  Sit MIN A   1       7.271   7.448  10.650  1.00  0.00          SI
+HETATM   77  Ob  MIN A   1       4.921   4.438  10.000  1.00  0.00           O
+HETATM   78  Ob  MIN A   1       5.901   2.008  10.210  1.00  0.00           O
+HETATM   79  Ob  MIN A   1       5.941   6.798  10.010  1.00  0.00           O
+HETATM   80  Ob  MIN A   1       8.501   2.328  10.010  1.00  0.00           O
+HETATM   81  Ob  MIN A   1       8.491   6.478  10.210  1.00  0.00           O
+HETATM   82  Ob  MIN A   1       7.481  -0.032  10.000  1.00  0.00           O
+HETATM   83  Op  MIN A   1       4.561   3.008  12.260  1.00  0.00           O
+HETATM   84  Op  MIN A   1       4.891   5.788  12.270  1.00  0.00           O
+HETATM   85  Op  MIN A   1       7.451   1.318  12.270  1.00  0.00           O
+HETATM   86  Op  MIN A   1       7.151   7.478  12.260  1.00  0.00           O
+HETATM   87  Oh  MIN A   1       4.561   8.568  12.320  1.00  0.00           O
+HETATM   88  Oh  MIN A   1       8.691   1.308  14.330  1.00  0.00           O
+HETATM   89  Oh  MIN A   1       3.951   4.048  14.310  1.00  0.00           O
+HETATM   90  Oh  MIN A   1       3.951   7.498  14.340  1.00  0.00           O
+HETATM   91  Oh  MIN A   1       6.521   3.028  14.340  1.00  0.00           O
+HETATM   92  Oh  MIN A   1       6.541   8.518  14.310  1.00  0.00           O
+HETATM   93  Oh  MIN A   1       6.131   5.778  14.330  1.00  0.00           O
+HETATM   94  Oh  MIN A   1       7.131   4.098  12.320  1.00  0.00           O
+HETATM   95  H   MIN A   1       5.021   0.458  12.320  1.00  0.00           H
+HETATM   96  H   MIN A   1       3.801   1.258  15.250  1.00  0.00           H
+HETATM   97  H   MIN A   1       3.701   4.308  15.200  1.00  0.00           H
+HETATM   98  H   MIN A   1       6.271   2.618  15.180  1.00  0.00           H
+HETATM   99  H   MIN A   1       3.711   7.088  15.180  1.00  0.00           H
+HETATM  100  H   MIN A   1       6.261  -0.162  15.200  1.00  0.00           H
+HETATM  101  H   MIN A   1       6.401   5.728  15.250  1.00  0.00           H
+HETATM  102  H   MIN A   1       7.611   4.928  12.320  1.00  0.00           H
+HETATM  103  Alo MIN A   1       3.591   4.056  20.453  1.00  0.00          AL
+HETATM  104  Alo MIN A   1       6.181   2.556  20.453  1.00  0.00          AL
+HETATM  105  Alo MIN A   1       3.622   7.026  20.453  1.00  0.00          AL
+HETATM  106  Alo MIN A   1       6.181   8.526  20.453  1.00  0.00          AL
+HETATM  107  Sit MIN A   1       7.912   2.736  17.783  1.00  0.00          SI
+HETATM  108  Sit MIN A   1       5.421   1.196  17.803  1.00  0.00          SI
+HETATM  109  Sit MIN A   1       2.861   5.666  17.803  1.00  0.00          SI
+HETATM  110  Sit MIN A   1       5.351   7.206  17.783  1.00  0.00          SI
+HETATM  111  Ob  MIN A   1       3.002   4.196  17.133  1.00  0.00           O
+HETATM  112  Ob  MIN A   1       3.982   1.766  17.343  1.00  0.00           O
+HETATM  113  Ob  MIN A   1       4.021   6.556  17.143  1.00  0.00           O
+HETATM  114  Ob  MIN A   1       6.582   2.086  17.143  1.00  0.00           O
+HETATM  115  Ob  MIN A   1       6.572   6.236  17.343  1.00  0.00           O
+HETATM  116  Ob  MIN A   1       5.561  -0.274  17.133  1.00  0.00           O
+HETATM  117  Op  MIN A   1       2.642   2.766  19.393  1.00  0.00           O
+HETATM  118  Op  MIN A   1       2.971   5.546  19.403  1.00  0.00           O
+HETATM  119  Op  MIN A   1       5.532   1.076  19.403  1.00  0.00           O
+HETATM  120  Op  MIN A   1       5.231   7.236  19.393  1.00  0.00           O
+HETATM  121  Oh  MIN A   1       2.642   8.326  19.453  1.00  0.00           O
+HETATM  122  Oh  MIN A   1       6.771   1.066  21.463  1.00  0.00           O
+HETATM  123  Oh  MIN A   1       2.031   3.806  21.443  1.00  0.00           O
+HETATM  124  Oh  MIN A   1       2.031   7.256  21.473  1.00  0.00           O
+HETATM  125  Oh  MIN A   1       4.601   2.786  21.473  1.00  0.00           O
+HETATM  126  Oh  MIN A   1       4.622   8.276  21.443  1.00  0.00           O
+HETATM  127  Oh  MIN A   1       4.212   5.536  21.463  1.00  0.00           O
+HETATM  128  Oh  MIN A   1       5.212   3.856  19.453  1.00  0.00           O
+HETATM  129  H   MIN A   1       3.102   0.216  19.453  1.00  0.00           H
+HETATM  130  H   MIN A   1       1.881   1.016  22.383  1.00  0.00           H
+HETATM  131  H   MIN A   1       1.782   4.066  22.333  1.00  0.00           H
+HETATM  132  H   MIN A   1       4.351   2.376  22.313  1.00  0.00           H
+HETATM  133  H   MIN A   1       1.792   6.846  22.313  1.00  0.00           H
+HETATM  134  H   MIN A   1       4.341  -0.404  22.333  1.00  0.00           H
+HETATM  135  H   MIN A   1       4.481   5.486  22.383  1.00  0.00           H
+HETATM  136  H   MIN A   1       5.691   4.686  19.453  1.00  0.00           H
+HETATM  137  Alo MIN A   1      10.665   4.298  13.320  1.00  0.00          AL
+HETATM  138  Alo MIN A   1      13.255   2.798  13.320  1.00  0.00          AL
+HETATM  139  Alo MIN A   1      10.695   7.268  13.320  1.00  0.00          AL
+HETATM  140  Alo MIN A   1      13.255   8.768  13.320  1.00  0.00          AL
+HETATM  141  Sit MIN A   1      14.985   2.978  10.650  1.00  0.00          SI
+HETATM  142  Sit MIN A   1      12.495   1.438  10.670  1.00  0.00          SI
+HETATM  143  Sit MIN A   1       9.935   5.908  10.670  1.00  0.00          SI
+HETATM  144  Sit MIN A   1      12.425   7.448  10.650  1.00  0.00          SI
+HETATM  145  Ob  MIN A   1      10.075   4.438  10.000  1.00  0.00           O
+HETATM  146  Ob  MIN A   1      11.055   2.008  10.210  1.00  0.00           O
+HETATM  147  Ob  MIN A   1      11.095   6.798  10.010  1.00  0.00           O
+HETATM  148  Ob  MIN A   1      13.655   2.328  10.010  1.00  0.00           O
+HETATM  149  Ob  MIN A   1      13.645   6.478  10.210  1.00  0.00           O
+HETATM  150  Ob  MIN A   1      12.635  -0.032  10.000  1.00  0.00           O
+HETATM  151  Op  MIN A   1       9.715   3.008  12.260  1.00  0.00           O
+HETATM  152  Op  MIN A   1      10.045   5.788  12.270  1.00  0.00           O
+HETATM  153  Op  MIN A   1      12.605   1.318  12.270  1.00  0.00           O
+HETATM  154  Op  MIN A   1      12.305   7.478  12.260  1.00  0.00           O
+HETATM  155  Oh  MIN A   1       9.715   8.568  12.320  1.00  0.00           O
+HETATM  156  Oh  MIN A   1      13.845   1.308  14.330  1.00  0.00           O
+HETATM  157  Oh  MIN A   1       9.105   4.048  14.310  1.00  0.00           O
+HETATM  158  Oh  MIN A   1       9.105   7.498  14.340  1.00  0.00           O
+HETATM  159  Oh  MIN A   1      11.675   3.028  14.340  1.00  0.00           O
+HETATM  160  Oh  MIN A   1      11.695   8.518  14.310  1.00  0.00           O
+HETATM  161  Oh  MIN A   1      11.285   5.778  14.330  1.00  0.00           O
+HETATM  162  Oh  MIN A   1      12.285   4.098  12.320  1.00  0.00           O
+HETATM  163  H   MIN A   1      10.175   0.458  12.320  1.00  0.00           H
+HETATM  164  H   MIN A   1       8.955   1.258  15.250  1.00  0.00           H
+HETATM  165  H   MIN A   1       8.855   4.308  15.200  1.00  0.00           H
+HETATM  166  H   MIN A   1      11.425   2.618  15.180  1.00  0.00           H
+HETATM  167  H   MIN A   1       8.865   7.088  15.180  1.00  0.00           H
+HETATM  168  H   MIN A   1      11.415  -0.162  15.200  1.00  0.00           H
+HETATM  169  H   MIN A   1      11.555   5.728  15.250  1.00  0.00           H
+HETATM  170  H   MIN A   1      12.765   4.928  12.320  1.00  0.00           H
+HETATM  171  Alo MIN A   1       8.745   4.056  20.453  1.00  0.00          AL
+HETATM  172  Alo MIN A   1      11.335   2.556  20.453  1.00  0.00          AL
+HETATM  173  Alo MIN A   1       8.775   7.026  20.453  1.00  0.00          AL
+HETATM  174  Alo MIN A   1      11.335   8.526  20.453  1.00  0.00          AL
+HETATM  175  Sit MIN A   1      13.066   2.736  17.783  1.00  0.00          SI
+HETATM  176  Sit MIN A   1      10.575   1.196  17.803  1.00  0.00          SI
+HETATM  177  Sit MIN A   1       8.015   5.666  17.803  1.00  0.00          SI
+HETATM  178  Sit MIN A   1      10.505   7.206  17.783  1.00  0.00          SI
+HETATM  179  Ob  MIN A   1       8.155   4.196  17.133  1.00  0.00           O
+HETATM  180  Ob  MIN A   1       9.136   1.766  17.343  1.00  0.00           O
+HETATM  181  Ob  MIN A   1       9.175   6.556  17.143  1.00  0.00           O
+HETATM  182  Ob  MIN A   1      11.736   2.086  17.143  1.00  0.00           O
+HETATM  183  Ob  MIN A   1      11.726   6.236  17.343  1.00  0.00           O
+HETATM  184  Ob  MIN A   1      10.716  -0.274  17.133  1.00  0.00           O
+HETATM  185  Op  MIN A   1       7.795   2.766  19.393  1.00  0.00           O
+HETATM  186  Op  MIN A   1       8.126   5.546  19.403  1.00  0.00           O
+HETATM  187  Op  MIN A   1      10.685   1.076  19.403  1.00  0.00           O
+HETATM  188  Op  MIN A   1      10.386   7.236  19.393  1.00  0.00           O
+HETATM  189  Oh  MIN A   1       7.795   8.326  19.453  1.00  0.00           O
+HETATM  190  Oh  MIN A   1      11.925   1.066  21.463  1.00  0.00           O
+HETATM  191  Oh  MIN A   1       7.186   3.806  21.443  1.00  0.00           O
+HETATM  192  Oh  MIN A   1       7.186   7.256  21.473  1.00  0.00           O
+HETATM  193  Oh  MIN A   1       9.755   2.786  21.473  1.00  0.00           O
+HETATM  194  Oh  MIN A   1       9.775   8.276  21.443  1.00  0.00           O
+HETATM  195  Oh  MIN A   1       9.366   5.536  21.463  1.00  0.00           O
+HETATM  196  Oh  MIN A   1      10.366   3.856  19.453  1.00  0.00           O
+HETATM  197  H   MIN A   1       8.255   0.216  19.453  1.00  0.00           H
+HETATM  198  H   MIN A   1       7.035   1.016  22.383  1.00  0.00           H
+HETATM  199  H   MIN A   1       6.936   4.066  22.333  1.00  0.00           H
+HETATM  200  H   MIN A   1       9.505   2.376  22.313  1.00  0.00           H
+HETATM  201  H   MIN A   1       6.946   6.846  22.313  1.00  0.00           H
+HETATM  202  H   MIN A   1       9.495  -0.404  22.333  1.00  0.00           H
+HETATM  203  H   MIN A   1       9.636   5.486  22.383  1.00  0.00           H
+HETATM  204  H   MIN A   1      10.845   4.686  19.453  1.00  0.00           H
+HETATM  205  Alo MIN A   1      15.819   4.298  13.320  1.00  0.00          AL
+HETATM  206  Alo MIN A   1      18.409   2.798  13.320  1.00  0.00          AL
+HETATM  207  Alo MIN A   1      15.849   7.268  13.320  1.00  0.00          AL
+HETATM  208  Alo MIN A   1      18.409   8.768  13.320  1.00  0.00          AL
+HETATM  209  Sit MIN A   1      20.139   2.978  10.650  1.00  0.00          SI
+HETATM  210  Sit MIN A   1      17.649   1.438  10.670  1.00  0.00          SI
+HETATM  211  Sit MIN A   1      15.089   5.908  10.670  1.00  0.00          SI
+HETATM  212  Sit MIN A   1      17.579   7.448  10.650  1.00  0.00          SI
+HETATM  213  Ob  MIN A   1      15.229   4.438  10.000  1.00  0.00           O
+HETATM  214  Ob  MIN A   1      16.209   2.008  10.210  1.00  0.00           O
+HETATM  215  Ob  MIN A   1      16.249   6.798  10.010  1.00  0.00           O
+HETATM  216  Ob  MIN A   1      18.809   2.328  10.010  1.00  0.00           O
+HETATM  217  Ob  MIN A   1      18.799   6.478  10.210  1.00  0.00           O
+HETATM  218  Ob  MIN A   1      17.789  -0.032  10.000  1.00  0.00           O
+HETATM  219  Op  MIN A   1      14.869   3.008  12.260  1.00  0.00           O
+HETATM  220  Op  MIN A   1      15.199   5.788  12.270  1.00  0.00           O
+HETATM  221  Op  MIN A   1      17.759   1.318  12.270  1.00  0.00           O
+HETATM  222  Op  MIN A   1      17.459   7.478  12.260  1.00  0.00           O
+HETATM  223  Oh  MIN A   1      14.869   8.568  12.320  1.00  0.00           O
+HETATM  224  Oh  MIN A   1      18.999   1.308  14.330  1.00  0.00           O
+HETATM  225  Oh  MIN A   1      14.259   4.048  14.310  1.00  0.00           O
+HETATM  226  Oh  MIN A   1      14.259   7.498  14.340  1.00  0.00           O
+HETATM  227  Oh  MIN A   1      16.829   3.028  14.340  1.00  0.00           O
+HETATM  228  Oh  MIN A   1      16.849   8.518  14.310  1.00  0.00           O
+HETATM  229  Oh  MIN A   1      16.439   5.778  14.330  1.00  0.00           O
+HETATM  230  Oh  MIN A   1      17.439   4.098  12.320  1.00  0.00           O
+HETATM  231  H   MIN A   1      15.329   0.458  12.320  1.00  0.00           H
+HETATM  232  H   MIN A   1      14.109   1.258  15.250  1.00  0.00           H
+HETATM  233  H   MIN A   1      14.009   4.308  15.200  1.00  0.00           H
+HETATM  234  H   MIN A   1      16.579   2.618  15.180  1.00  0.00           H
+HETATM  235  H   MIN A   1      14.019   7.088  15.180  1.00  0.00           H
+HETATM  236  H   MIN A   1      16.569  -0.162  15.200  1.00  0.00           H
+HETATM  237  H   MIN A   1      16.709   5.728  15.250  1.00  0.00           H
+HETATM  238  H   MIN A   1      17.919   4.928  12.320  1.00  0.00           H
+HETATM  239  Alo MIN A   1      13.899   4.056  20.453  1.00  0.00          AL
+HETATM  240  Alo MIN A   1      16.489   2.556  20.453  1.00  0.00          AL
+HETATM  241  Alo MIN A   1      13.930   7.026  20.453  1.00  0.00          AL
+HETATM  242  Alo MIN A   1      16.489   8.526  20.453  1.00  0.00          AL
+HETATM  243  Sit MIN A   1      18.220   2.736  17.783  1.00  0.00          SI
+HETATM  244  Sit MIN A   1      15.729   1.196  17.803  1.00  0.00          SI
+HETATM  245  Sit MIN A   1      13.169   5.666  17.803  1.00  0.00          SI
+HETATM  246  Sit MIN A   1      15.659   7.206  17.783  1.00  0.00          SI
+HETATM  247  Ob  MIN A   1      13.309   4.196  17.133  1.00  0.00           O
+HETATM  248  Ob  MIN A   1      14.290   1.766  17.343  1.00  0.00           O
+HETATM  249  Ob  MIN A   1      14.329   6.556  17.143  1.00  0.00           O
+HETATM  250  Ob  MIN A   1      16.890   2.086  17.143  1.00  0.00           O
+HETATM  251  Ob  MIN A   1      16.880   6.236  17.343  1.00  0.00           O
+HETATM  252  Ob  MIN A   1      15.870  -0.274  17.133  1.00  0.00           O
+HETATM  253  Op  MIN A   1      12.950   2.766  19.393  1.00  0.00           O
+HETATM  254  Op  MIN A   1      13.280   5.546  19.403  1.00  0.00           O
+HETATM  255  Op  MIN A   1      15.839   1.076  19.403  1.00  0.00           O
+HETATM  256  Op  MIN A   1      15.540   7.236  19.393  1.00  0.00           O
+HETATM  257  Oh  MIN A   1      12.950   8.326  19.453  1.00  0.00           O
+HETATM  258  Oh  MIN A   1      17.079   1.066  21.463  1.00  0.00           O
+HETATM  259  Oh  MIN A   1      12.339   3.806  21.443  1.00  0.00           O
+HETATM  260  Oh  MIN A   1      12.339   7.256  21.473  1.00  0.00           O
+HETATM  261  Oh  MIN A   1      14.909   2.786  21.473  1.00  0.00           O
+HETATM  262  Oh  MIN A   1      14.930   8.276  21.443  1.00  0.00           O
+HETATM  263  Oh  MIN A   1      14.520   5.536  21.463  1.00  0.00           O
+HETATM  264  Oh  MIN A   1      15.520   3.856  19.453  1.00  0.00           O
+HETATM  265  H   MIN A   1      13.409   0.216  19.453  1.00  0.00           H
+HETATM  266  H   MIN A   1      12.190   1.016  22.383  1.00  0.00           H
+HETATM  267  H   MIN A   1      12.089   4.066  22.333  1.00  0.00           H
+HETATM  268  H   MIN A   1      14.659   2.376  22.313  1.00  0.00           H
+HETATM  269  H   MIN A   1      12.100   6.846  22.313  1.00  0.00           H
+HETATM  270  H   MIN A   1      14.649  -0.404  22.333  1.00  0.00           H
+HETATM  271  H   MIN A   1      14.790   5.486  22.383  1.00  0.00           H
+HETATM  272  H   MIN A   1      15.999   4.686  19.453  1.00  0.00           H
+HETATM  273  Alo MIN A   1       0.388  13.240  13.320  1.00  0.00          AL
+HETATM  274  Alo MIN A   1       2.978  11.740  13.320  1.00  0.00          AL
+HETATM  275  Alo MIN A   1       0.418  16.210  13.320  1.00  0.00          AL
+HETATM  276  Alo MIN A   1       2.978  17.710  13.320  1.00  0.00          AL
+HETATM  277  Sit MIN A   1       4.708  11.920  10.650  1.00  0.00          SI
+HETATM  278  Sit MIN A   1       2.218  10.380  10.670  1.00  0.00          SI
+HETATM  279  Sit MIN A   1      -0.342  14.850  10.670  1.00  0.00          SI
+HETATM  280  Sit MIN A   1       2.148  16.390  10.650  1.00  0.00          SI
+HETATM  281  Ob  MIN A   1      -0.202  13.380  10.000  1.00  0.00           O
+HETATM  282  Ob  MIN A   1       0.778  10.950  10.210  1.00  0.00           O
+HETATM  283  Ob  MIN A   1       0.818  15.740  10.010  1.00  0.00           O
+HETATM  284  Ob  MIN A   1       3.378  11.270  10.010  1.00  0.00           O
+HETATM  285  Ob  MIN A   1       3.368  15.420  10.210  1.00  0.00           O
+HETATM  286  Ob  MIN A   1       2.358   8.910  10.000  1.00  0.00           O
+HETATM  287  Op  MIN A   1      -0.562  11.950  12.260  1.00  0.00           O
+HETATM  288  Op  MIN A   1      -0.232  14.730  12.270  1.00  0.00           O
+HETATM  289  Op  MIN A   1       2.328  10.260  12.270  1.00  0.00           O
+HETATM  290  Op  MIN A   1       2.028  16.420  12.260  1.00  0.00           O
+HETATM  291  Oh  MIN A   1      -0.562  17.510  12.320  1.00  0.00           O
+HETATM  292  Oh  MIN A   1       3.568  10.250  14.330  1.00  0.00           O
+HETATM  293  Oh  MIN A   1      -1.172  12.990  14.310  1.00  0.00           O
+HETATM  294  Oh  MIN A   1      -1.172  16.440  14.340  1.00  0.00           O
+HETATM  295  Oh  MIN A   1       1.398  11.970  14.340  1.00  0.00           O
+HETATM  296  Oh  MIN A   1       1.418  17.460  14.310  1.00  0.00           O
+HETATM  297  Oh  MIN A   1       1.008  14.720  14.330  1.00  0.00           O
+HETATM  298  Oh  MIN A   1       2.008  13.040  12.320  1.00  0.00           O
+HETATM  299  H   MIN A   1      -0.102   9.400  12.320  1.00  0.00           H
+HETATM  300  H   MIN A   1      -1.322  10.200  15.250  1.00  0.00           H
+HETATM  301  H   MIN A   1      -1.422  13.250  15.200  1.00  0.00           H
+HETATM  302  H   MIN A   1       1.148  11.560  15.180  1.00  0.00           H
+HETATM  303  H   MIN A   1      -1.412  16.030  15.180  1.00  0.00           H
+HETATM  304  H   MIN A   1       1.138   8.780  15.200  1.00  0.00           H
+HETATM  305  H   MIN A   1       1.278  14.670  15.250  1.00  0.00           H
+HETATM  306  H   MIN A   1       2.488  13.870  12.320  1.00  0.00           H
+HETATM  307  Alo MIN A   1      -1.531  12.998  20.453  1.00  0.00          AL
+HETATM  308  Alo MIN A   1       1.059  11.498  20.453  1.00  0.00          AL
+HETATM  309  Alo MIN A   1      -1.501  15.968  20.453  1.00  0.00          AL
+HETATM  310  Alo MIN A   1       1.059  17.468  20.453  1.00  0.00          AL
+HETATM  311  Sit MIN A   1       2.789  11.678  17.783  1.00  0.00          SI
+HETATM  312  Sit MIN A   1       0.299  10.138  17.803  1.00  0.00          SI
+HETATM  313  Sit MIN A   1      -2.261  14.608  17.803  1.00  0.00          SI
+HETATM  314  Sit MIN A   1       0.229  16.148  17.783  1.00  0.00          SI
+HETATM  315  Ob  MIN A   1      -2.121  13.138  17.133  1.00  0.00           O
+HETATM  316  Ob  MIN A   1      -1.141  10.708  17.343  1.00  0.00           O
+HETATM  317  Ob  MIN A   1      -1.101  15.498  17.143  1.00  0.00           O
+HETATM  318  Ob  MIN A   1       1.459  11.028  17.143  1.00  0.00           O
+HETATM  319  Ob  MIN A   1       1.449  15.178  17.343  1.00  0.00           O
+HETATM  320  Ob  MIN A   1       0.439   8.668  17.133  1.00  0.00           O
+HETATM  321  Op  MIN A   1      -2.481  11.708  19.393  1.00  0.00           O
+HETATM  322  Op  MIN A   1      -2.151  14.488  19.403  1.00  0.00           O
+HETATM  323  Op  MIN A   1       0.409  10.018  19.403  1.00  0.00           O
+HETATM  324  Op  MIN A   1       0.109  16.178  19.393  1.00  0.00           O
+HETATM  325  Oh  MIN A   1      -2.481  17.268  19.453  1.00  0.00           O
+HETATM  326  Oh  MIN A   1       1.649  10.008  21.463  1.00  0.00           O
+HETATM  327  Oh  MIN A   1      -3.091  12.748  21.443  1.00  0.00           O
+HETATM  328  Oh  MIN A   1      -3.091  16.198  21.473  1.00  0.00           O
+HETATM  329  Oh  MIN A   1      -0.521  11.728  21.473  1.00  0.00           O
+HETATM  330  Oh  MIN A   1      -0.501  17.218  21.443  1.00  0.00           O
+HETATM  331  Oh  MIN A   1      -0.911  14.478  21.463  1.00  0.00           O
+HETATM  332  Oh  MIN A   1       0.089  12.798  19.453  1.00  0.00           O
+HETATM  333  H   MIN A   1      -2.021   9.158  19.453  1.00  0.00           H
+HETATM  334  H   MIN A   1      -3.241   9.958  22.383  1.00  0.00           H
+HETATM  335  H   MIN A   1      -3.341  13.008  22.333  1.00  0.00           H
+HETATM  336  H   MIN A   1      -0.771  11.318  22.313  1.00  0.00           H
+HETATM  337  H   MIN A   1      -3.331  15.788  22.313  1.00  0.00           H
+HETATM  338  H   MIN A   1      -0.781   8.538  22.333  1.00  0.00           H
+HETATM  339  H   MIN A   1      -0.641  14.428  22.383  1.00  0.00           H
+HETATM  340  H   MIN A   1       0.569  13.628  19.453  1.00  0.00           H
+HETATM  341  Alo MIN A   1       5.542  13.240  13.320  1.00  0.00          AL
+HETATM  342  Alo MIN A   1       8.132  11.740  13.320  1.00  0.00          AL
+HETATM  343  Alo MIN A   1       5.572  16.210  13.320  1.00  0.00          AL
+HETATM  344  Alo MIN A   1       8.132  17.710  13.320  1.00  0.00          AL
+HETATM  345  Sit MIN A   1       9.862  11.920  10.650  1.00  0.00          SI
+HETATM  346  Sit MIN A   1       7.372  10.380  10.670  1.00  0.00          SI
+HETATM  347  Sit MIN A   1       4.812  14.850  10.670  1.00  0.00          SI
+HETATM  348  Sit MIN A   1       7.302  16.390  10.650  1.00  0.00          SI
+HETATM  349  Ob  MIN A   1       4.952  13.380  10.000  1.00  0.00           O
+HETATM  350  Ob  MIN A   1       5.932  10.950  10.210  1.00  0.00           O
+HETATM  351  Ob  MIN A   1       5.972  15.740  10.010  1.00  0.00           O
+HETATM  352  Ob  MIN A   1       8.532  11.270  10.010  1.00  0.00           O
+HETATM  353  Ob  MIN A   1       8.522  15.420  10.210  1.00  0.00           O
+HETATM  354  Ob  MIN A   1       7.512   8.910  10.000  1.00  0.00           O
+HETATM  355  Op  MIN A   1       4.592  11.950  12.260  1.00  0.00           O
+HETATM  356  Op  MIN A   1       4.922  14.730  12.270  1.00  0.00           O
+HETATM  357  Op  MIN A   1       7.482  10.260  12.270  1.00  0.00           O
+HETATM  358  Op  MIN A   1       7.182  16.420  12.260  1.00  0.00           O
+HETATM  359  Oh  MIN A   1       4.592  17.510  12.320  1.00  0.00           O
+HETATM  360  Oh  MIN A   1       8.722  10.250  14.330  1.00  0.00           O
+HETATM  361  Oh  MIN A   1       3.982  12.990  14.310  1.00  0.00           O
+HETATM  362  Oh  MIN A   1       3.982  16.440  14.340  1.00  0.00           O
+HETATM  363  Oh  MIN A   1       6.552  11.970  14.340  1.00  0.00           O
+HETATM  364  Oh  MIN A   1       6.572  17.460  14.310  1.00  0.00           O
+HETATM  365  Oh  MIN A   1       6.162  14.720  14.330  1.00  0.00           O
+HETATM  366  Oh  MIN A   1       7.162  13.040  12.320  1.00  0.00           O
+HETATM  367  H   MIN A   1       5.052   9.400  12.320  1.00  0.00           H
+HETATM  368  H   MIN A   1       3.832  10.200  15.250  1.00  0.00           H
+HETATM  369  H   MIN A   1       3.732  13.250  15.200  1.00  0.00           H
+HETATM  370  H   MIN A   1       6.302  11.560  15.180  1.00  0.00           H
+HETATM  371  H   MIN A   1       3.742  16.030  15.180  1.00  0.00           H
+HETATM  372  H   MIN A   1       6.292   8.780  15.200  1.00  0.00           H
+HETATM  373  H   MIN A   1       6.432  14.670  15.250  1.00  0.00           H
+HETATM  374  H   MIN A   1       7.642  13.870  12.320  1.00  0.00           H
+HETATM  375  Alo MIN A   1       3.623  12.998  20.453  1.00  0.00          AL
+HETATM  376  Alo MIN A   1       6.213  11.498  20.453  1.00  0.00          AL
+HETATM  377  Alo MIN A   1       3.653  15.968  20.453  1.00  0.00          AL
+HETATM  378  Alo MIN A   1       6.213  17.468  20.453  1.00  0.00          AL
+HETATM  379  Sit MIN A   1       7.943  11.678  17.783  1.00  0.00          SI
+HETATM  380  Sit MIN A   1       5.453  10.138  17.803  1.00  0.00          SI
+HETATM  381  Sit MIN A   1       2.893  14.608  17.803  1.00  0.00          SI
+HETATM  382  Sit MIN A   1       5.383  16.148  17.783  1.00  0.00          SI
+HETATM  383  Ob  MIN A   1       3.033  13.138  17.133  1.00  0.00           O
+HETATM  384  Ob  MIN A   1       4.013  10.708  17.343  1.00  0.00           O
+HETATM  385  Ob  MIN A   1       4.053  15.498  17.143  1.00  0.00           O
+HETATM  386  Ob  MIN A   1       6.613  11.028  17.143  1.00  0.00           O
+HETATM  387  Ob  MIN A   1       6.603  15.178  17.343  1.00  0.00           O
+HETATM  388  Ob  MIN A   1       5.593   8.668  17.133  1.00  0.00           O
+HETATM  389  Op  MIN A   1       2.673  11.708  19.393  1.00  0.00           O
+HETATM  390  Op  MIN A   1       3.003  14.488  19.403  1.00  0.00           O
+HETATM  391  Op  MIN A   1       5.563  10.018  19.403  1.00  0.00           O
+HETATM  392  Op  MIN A   1       5.263  16.178  19.393  1.00  0.00           O
+HETATM  393  Oh  MIN A   1       2.673  17.268  19.453  1.00  0.00           O
+HETATM  394  Oh  MIN A   1       6.803  10.008  21.463  1.00  0.00           O
+HETATM  395  Oh  MIN A   1       2.063  12.748  21.443  1.00  0.00           O
+HETATM  396  Oh  MIN A   1       2.063  16.198  21.473  1.00  0.00           O
+HETATM  397  Oh  MIN A   1       4.633  11.728  21.473  1.00  0.00           O
+HETATM  398  Oh  MIN A   1       4.653  17.218  21.443  1.00  0.00           O
+HETATM  399  Oh  MIN A   1       4.243  14.478  21.463  1.00  0.00           O
+HETATM  400  Oh  MIN A   1       5.243  12.798  19.453  1.00  0.00           O
+HETATM  401  H   MIN A   1       3.133   9.158  19.453  1.00  0.00           H
+HETATM  402  H   MIN A   1       1.913   9.958  22.383  1.00  0.00           H
+HETATM  403  H   MIN A   1       1.813  13.008  22.333  1.00  0.00           H
+HETATM  404  H   MIN A   1       4.383  11.318  22.313  1.00  0.00           H
+HETATM  405  H   MIN A   1       1.823  15.788  22.313  1.00  0.00           H
+HETATM  406  H   MIN A   1       4.373   8.538  22.333  1.00  0.00           H
+HETATM  407  H   MIN A   1       4.513  14.428  22.383  1.00  0.00           H
+HETATM  408  H   MIN A   1       5.723  13.628  19.453  1.00  0.00           H
+HETATM  409  Alo MIN A   1      10.696  13.240  13.320  1.00  0.00          AL
+HETATM  410  Alo MIN A   1      13.286  11.740  13.320  1.00  0.00          AL
+HETATM  411  Alo MIN A   1      10.726  16.210  13.320  1.00  0.00          AL
+HETATM  412  Alo MIN A   1      13.286  17.710  13.320  1.00  0.00          AL
+HETATM  413  Sit MIN A   1      15.016  11.920  10.650  1.00  0.00          SI
+HETATM  414  Sit MIN A   1      12.526  10.380  10.670  1.00  0.00          SI
+HETATM  415  Sit MIN A   1       9.966  14.850  10.670  1.00  0.00          SI
+HETATM  416  Sit MIN A   1      12.456  16.390  10.650  1.00  0.00          SI
+HETATM  417  Ob  MIN A   1      10.106  13.380  10.000  1.00  0.00           O
+HETATM  418  Ob  MIN A   1      11.086  10.950  10.210  1.00  0.00           O
+HETATM  419  Ob  MIN A   1      11.126  15.740  10.010  1.00  0.00           O
+HETATM  420  Ob  MIN A   1      13.686  11.270  10.010  1.00  0.00           O
+HETATM  421  Ob  MIN A   1      13.676  15.420  10.210  1.00  0.00           O
+HETATM  422  Ob  MIN A   1      12.666   8.910  10.000  1.00  0.00           O
+HETATM  423  Op  MIN A   1       9.746  11.950  12.260  1.00  0.00           O
+HETATM  424  Op  MIN A   1      10.076  14.730  12.270  1.00  0.00           O
+HETATM  425  Op  MIN A   1      12.636  10.260  12.270  1.00  0.00           O
+HETATM  426  Op  MIN A   1      12.336  16.420  12.260  1.00  0.00           O
+HETATM  427  Oh  MIN A   1       9.746  17.510  12.320  1.00  0.00           O
+HETATM  428  Oh  MIN A   1      13.876  10.250  14.330  1.00  0.00           O
+HETATM  429  Oh  MIN A   1       9.136  12.990  14.310  1.00  0.00           O
+HETATM  430  Oh  MIN A   1       9.136  16.440  14.340  1.00  0.00           O
+HETATM  431  Oh  MIN A   1      11.706  11.970  14.340  1.00  0.00           O
+HETATM  432  Oh  MIN A   1      11.726  17.460  14.310  1.00  0.00           O
+HETATM  433  Oh  MIN A   1      11.316  14.720  14.330  1.00  0.00           O
+HETATM  434  Oh  MIN A   1      12.316  13.040  12.320  1.00  0.00           O
+HETATM  435  H   MIN A   1      10.206   9.400  12.320  1.00  0.00           H
+HETATM  436  H   MIN A   1       8.986  10.200  15.250  1.00  0.00           H
+HETATM  437  H   MIN A   1       8.886  13.250  15.200  1.00  0.00           H
+HETATM  438  H   MIN A   1      11.456  11.560  15.180  1.00  0.00           H
+HETATM  439  H   MIN A   1       8.896  16.030  15.180  1.00  0.00           H
+HETATM  440  H   MIN A   1      11.446   8.780  15.200  1.00  0.00           H
+HETATM  441  H   MIN A   1      11.586  14.670  15.250  1.00  0.00           H
+HETATM  442  H   MIN A   1      12.796  13.870  12.320  1.00  0.00           H
+HETATM  443  Alo MIN A   1       8.777  12.998  20.453  1.00  0.00          AL
+HETATM  444  Alo MIN A   1      11.367  11.498  20.453  1.00  0.00          AL
+HETATM  445  Alo MIN A   1       8.807  15.968  20.453  1.00  0.00          AL
+HETATM  446  Alo MIN A   1      11.367  17.468  20.453  1.00  0.00          AL
+HETATM  447  Sit MIN A   1      13.097  11.678  17.783  1.00  0.00          SI
+HETATM  448  Sit MIN A   1      10.607  10.138  17.803  1.00  0.00          SI
+HETATM  449  Sit MIN A   1       8.047  14.608  17.803  1.00  0.00          SI
+HETATM  450  Sit MIN A   1      10.537  16.148  17.783  1.00  0.00          SI
+HETATM  451  Ob  MIN A   1       8.187  13.138  17.133  1.00  0.00           O
+HETATM  452  Ob  MIN A   1       9.167  10.708  17.343  1.00  0.00           O
+HETATM  453  Ob  MIN A   1       9.207  15.498  17.143  1.00  0.00           O
+HETATM  454  Ob  MIN A   1      11.767  11.028  17.143  1.00  0.00           O
+HETATM  455  Ob  MIN A   1      11.757  15.178  17.343  1.00  0.00           O
+HETATM  456  Ob  MIN A   1      10.747   8.668  17.133  1.00  0.00           O
+HETATM  457  Op  MIN A   1       7.827  11.708  19.393  1.00  0.00           O
+HETATM  458  Op  MIN A   1       8.157  14.488  19.403  1.00  0.00           O
+HETATM  459  Op  MIN A   1      10.717  10.018  19.403  1.00  0.00           O
+HETATM  460  Op  MIN A   1      10.417  16.178  19.393  1.00  0.00           O
+HETATM  461  Oh  MIN A   1       7.827  17.268  19.453  1.00  0.00           O
+HETATM  462  Oh  MIN A   1      11.957  10.008  21.463  1.00  0.00           O
+HETATM  463  Oh  MIN A   1       7.217  12.748  21.443  1.00  0.00           O
+HETATM  464  Oh  MIN A   1       7.217  16.198  21.473  1.00  0.00           O
+HETATM  465  Oh  MIN A   1       9.787  11.728  21.473  1.00  0.00           O
+HETATM  466  Oh  MIN A   1       9.807  17.218  21.443  1.00  0.00           O
+HETATM  467  Oh  MIN A   1       9.397  14.478  21.463  1.00  0.00           O
+HETATM  468  Oh  MIN A   1      10.397  12.798  19.453  1.00  0.00           O
+HETATM  469  H   MIN A   1       8.287   9.158  19.453  1.00  0.00           H
+HETATM  470  H   MIN A   1       7.067   9.958  22.383  1.00  0.00           H
+HETATM  471  H   MIN A   1       6.967  13.008  22.333  1.00  0.00           H
+HETATM  472  H   MIN A   1       9.537  11.318  22.313  1.00  0.00           H
+HETATM  473  H   MIN A   1       6.977  15.788  22.313  1.00  0.00           H
+HETATM  474  H   MIN A   1       9.527   8.538  22.333  1.00  0.00           H
+HETATM  475  H   MIN A   1       9.667  14.428  22.383  1.00  0.00           H
+HETATM  476  H   MIN A   1      10.877  13.628  19.453  1.00  0.00           H
+HETATM  477  Alo MIN A   1      15.850  13.240  13.320  1.00  0.00          AL
+HETATM  478  Alo MIN A   1      18.440  11.740  13.320  1.00  0.00          AL
+HETATM  479  Alo MIN A   1      15.880  16.210  13.320  1.00  0.00          AL
+HETATM  480  Alo MIN A   1      18.440  17.710  13.320  1.00  0.00          AL
+HETATM  481  Sit MIN A   1      20.170  11.920  10.650  1.00  0.00          SI
+HETATM  482  Sit MIN A   1      17.680  10.380  10.670  1.00  0.00          SI
+HETATM  483  Sit MIN A   1      15.120  14.850  10.670  1.00  0.00          SI
+HETATM  484  Sit MIN A   1      17.610  16.390  10.650  1.00  0.00          SI
+HETATM  485  Ob  MIN A   1      15.260  13.380  10.000  1.00  0.00           O
+HETATM  486  Ob  MIN A   1      16.240  10.950  10.210  1.00  0.00           O
+HETATM  487  Ob  MIN A   1      16.280  15.740  10.010  1.00  0.00           O
+HETATM  488  Ob  MIN A   1      18.840  11.270  10.010  1.00  0.00           O
+HETATM  489  Ob  MIN A   1      18.830  15.420  10.210  1.00  0.00           O
+HETATM  490  Ob  MIN A   1      17.820   8.910  10.000  1.00  0.00           O
+HETATM  491  Op  MIN A   1      14.900  11.950  12.260  1.00  0.00           O
+HETATM  492  Op  MIN A   1      15.230  14.730  12.270  1.00  0.00           O
+HETATM  493  Op  MIN A   1      17.790  10.260  12.270  1.00  0.00           O
+HETATM  494  Op  MIN A   1      17.490  16.420  12.260  1.00  0.00           O
+HETATM  495  Oh  MIN A   1      14.900  17.510  12.320  1.00  0.00           O
+HETATM  496  Oh  MIN A   1      19.030  10.250  14.330  1.00  0.00           O
+HETATM  497  Oh  MIN A   1      14.290  12.990  14.310  1.00  0.00           O
+HETATM  498  Oh  MIN A   1      14.290  16.440  14.340  1.00  0.00           O
+HETATM  499  Oh  MIN A   1      16.860  11.970  14.340  1.00  0.00           O
+HETATM  500  Oh  MIN A   1      16.880  17.460  14.310  1.00  0.00           O
+HETATM  501  Oh  MIN A   1      16.470  14.720  14.330  1.00  0.00           O
+HETATM  502  Oh  MIN A   1      17.470  13.040  12.320  1.00  0.00           O
+HETATM  503  H   MIN A   1      15.360   9.400  12.320  1.00  0.00           H
+HETATM  504  H   MIN A   1      14.140  10.200  15.250  1.00  0.00           H
+HETATM  505  H   MIN A   1      14.040  13.250  15.200  1.00  0.00           H
+HETATM  506  H   MIN A   1      16.610  11.560  15.180  1.00  0.00           H
+HETATM  507  H   MIN A   1      14.050  16.030  15.180  1.00  0.00           H
+HETATM  508  H   MIN A   1      16.600   8.780  15.200  1.00  0.00           H
+HETATM  509  H   MIN A   1      16.740  14.670  15.250  1.00  0.00           H
+HETATM  510  H   MIN A   1      17.950  13.870  12.320  1.00  0.00           H
+HETATM  511  Alo MIN A   1      13.931  12.998  20.453  1.00  0.00          AL
+HETATM  512  Alo MIN A   1      16.521  11.498  20.453  1.00  0.00          AL
+HETATM  513  Alo MIN A   1      13.961  15.968  20.453  1.00  0.00          AL
+HETATM  514  Alo MIN A   1      16.521  17.468  20.453  1.00  0.00          AL
+HETATM  515  Sit MIN A   1      18.251  11.678  17.783  1.00  0.00          SI
+HETATM  516  Sit MIN A   1      15.761  10.138  17.803  1.00  0.00          SI
+HETATM  517  Sit MIN A   1      13.201  14.608  17.803  1.00  0.00          SI
+HETATM  518  Sit MIN A   1      15.691  16.148  17.783  1.00  0.00          SI
+HETATM  519  Ob  MIN A   1      13.341  13.138  17.133  1.00  0.00           O
+HETATM  520  Ob  MIN A   1      14.321  10.708  17.343  1.00  0.00           O
+HETATM  521  Ob  MIN A   1      14.361  15.498  17.143  1.00  0.00           O
+HETATM  522  Ob  MIN A   1      16.921  11.028  17.143  1.00  0.00           O
+HETATM  523  Ob  MIN A   1      16.911  15.178  17.343  1.00  0.00           O
+HETATM  524  Ob  MIN A   1      15.901   8.668  17.133  1.00  0.00           O
+HETATM  525  Op  MIN A   1      12.981  11.708  19.393  1.00  0.00           O
+HETATM  526  Op  MIN A   1      13.311  14.488  19.403  1.00  0.00           O
+HETATM  527  Op  MIN A   1      15.871  10.018  19.403  1.00  0.00           O
+HETATM  528  Op  MIN A   1      15.571  16.178  19.393  1.00  0.00           O
+HETATM  529  Oh  MIN A   1      12.981  17.268  19.453  1.00  0.00           O
+HETATM  530  Oh  MIN A   1      17.111  10.008  21.463  1.00  0.00           O
+HETATM  531  Oh  MIN A   1      12.371  12.748  21.443  1.00  0.00           O
+HETATM  532  Oh  MIN A   1      12.371  16.198  21.473  1.00  0.00           O
+HETATM  533  Oh  MIN A   1      14.941  11.728  21.473  1.00  0.00           O
+HETATM  534  Oh  MIN A   1      14.961  17.218  21.443  1.00  0.00           O
+HETATM  535  Oh  MIN A   1      14.551  14.478  21.463  1.00  0.00           O
+HETATM  536  Oh  MIN A   1      15.551  12.798  19.453  1.00  0.00           O
+HETATM  537  H   MIN A   1      13.441   9.158  19.453  1.00  0.00           H
+HETATM  538  H   MIN A   1      12.221   9.958  22.383  1.00  0.00           H
+HETATM  539  H   MIN A   1      12.121  13.008  22.333  1.00  0.00           H
+HETATM  540  H   MIN A   1      14.691  11.318  22.313  1.00  0.00           H
+HETATM  541  H   MIN A   1      12.131  15.788  22.313  1.00  0.00           H
+HETATM  542  H   MIN A   1      14.681   8.538  22.333  1.00  0.00           H
+HETATM  543  H   MIN A   1      14.821  14.428  22.383  1.00  0.00           H
+HETATM  544  H   MIN A   1      16.031  13.628  19.453  1.00  0.00           H
+CONECT    1   15   16   21   23
+CONECT    1   25   26
+CONECT    2   17   20   23   26
+CONECT    2   83   89
+CONECT    3   16   18   19   22
+CONECT    3   24   25
+CONECT    4   18   24   87   90
+CONECT    4  289  292
+CONECT    5   12   77   78   83
+CONECT    6   10   12   14   17
+CONECT    7    9   11   16
+CONECT    8   11   13   18  286
+CONECT    9    7
+CONECT   10    6
+CONECT   11    7    8
+CONECT   12    5    6
+CONECT   13    8   75
+CONECT   14    6
+CONECT   15    1
+CONECT   16    1    3    7
+CONECT   17    2    6
+CONECT   18    3    4    8
+CONECT   19    3  299
+CONECT   20    2   96
+CONECT   21    1   29
+CONECT   22    3   31
+CONECT   23    1    2   30
+CONECT   24    3    4  304
+CONECT   25    1    3   33
+CONECT   26    1    2   34
+CONECT   29   21
+CONECT   30   23
+CONECT   31   22
+CONECT   33   25
+CONECT   34   26
+CONECT   35   49   50   55   57
+CONECT   35   59   60
+CONECT   36   51   54   57   60
+CONECT   36  117  123
+CONECT   37   50   52   53   56
+CONECT   37   58   59
+CONECT   38   52   58  121  124
+CONECT   38  323  326
+CONECT   39   46  111  112  117
+CONECT   40   44   46   48   51
+CONECT   41   43   45   50
+CONECT   42   45   47   52  320
+CONECT   43   41
+CONECT   44   40
+CONECT   45   41   42
+CONECT   46   39   40
+CONECT   47   42  109
+CONECT   48   40
+CONECT   49   35
+CONECT   50   35   37   41
+CONECT   51   36   40
+CONECT   52   37   38   42
+CONECT   53   37  333
+CONECT   54   36  130
+CONECT   55   35   63
+CONECT   56   37   65
+CONECT   57   35   36   64
+CONECT   58   37   38  338
+CONECT   59   35   37   67
+CONECT   60   35   36   68
+CONECT   63   55
+CONECT   64   57
+CONECT   65   56
+CONECT   67   59
+CONECT   68   60
+CONECT   69   83   84   89   91
+CONECT   69   93   94
+CONECT   70   85   88   91   94
+CONECT   70  151  157
+CONECT   71   84   86   87   90
+CONECT   71   92   93
+CONECT   72   86   92  155  158
+CONECT   72  357  360
+CONECT   73   80  145  146  151
+CONECT   74   78   80   82   85
+CONECT   75   13   77   79   84
+CONECT   76   79   81   86  354
+CONECT   77    5   75
+CONECT   78    5   74
+CONECT   79   75   76
+CONECT   80   73   74
+CONECT   81   76  143
+CONECT   82   74
+CONECT   83    2    5   69
+CONECT   84   69   71   75
+CONECT   85   70   74
+CONECT   86   71   72   76
+CONECT   87    4   71  367
+CONECT   88   70  164
+CONECT   89    2   69   97
+CONECT   90    4   71   99
+CONECT   91   69   70   98
+CONECT   92   71   72  372
+CONECT   93   69   71  101
+CONECT   94   69   70  102
+CONECT   96   20
+CONECT   97   89
+CONECT   98   91
+CONECT   99   90
+CONECT  101   93
+CONECT  102   94
+CONECT  103  117  118  123  125
+CONECT  103  127  128
+CONECT  104  119  122  125  128
+CONECT  104  185  191
+CONECT  105  118  120  121  124
+CONECT  105  126  127
+CONECT  106  120  126  189  192
+CONECT  106  391  394
+CONECT  107  114  179  180  185
+CONECT  108  112  114  116  119
+CONECT  109   47  111  113  118
+CONECT  110  113  115  120  388
+CONECT  111   39  109
+CONECT  112   39  108
+CONECT  113  109  110
+CONECT  114  107  108
+CONECT  115  110  177
+CONECT  116  108
+CONECT  117   36   39  103
+CONECT  118  103  105  109
+CONECT  119  104  108
+CONECT  120  105  106  110
+CONECT  121   38  105  401
+CONECT  122  104  198
+CONECT  123   36  103  131
+CONECT  124   38  105  133
+CONECT  125  103  104  132
+CONECT  126  105  106  406
+CONECT  127  103  105  135
+CONECT  128  103  104  136
+CONECT  130   54
+CONECT  131  123
+CONECT  132  125
+CONECT  133  124
+CONECT  135  127
+CONECT  136  128
+CONECT  137  151  152  157  159
+CONECT  137  161  162
+CONECT  138  153  156  159  162
+CONECT  138  219  225
+CONECT  139  152  154  155  158
+CONECT  139  160  161
+CONECT  140  154  160  223  226
+CONECT  140  425  428
+CONECT  141  148  213  214  219
+CONECT  142  146  148  150  153
+CONECT  143   81  145  147  152
+CONECT  144  147  149  154  422
+CONECT  145   73  143
+CONECT  146   73  142
+CONECT  147  143  144
+CONECT  148  141  142
+CONECT  149  144  211
+CONECT  150  142
+CONECT  151   70   73  137
+CONECT  152  137  139  143
+CONECT  153  138  142
+CONECT  154  139  140  144
+CONECT  155   72  139  435
+CONECT  156  138  232
+CONECT  157   70  137  165
+CONECT  158   72  139  167
+CONECT  159  137  138  166
+CONECT  160  139  140  440
+CONECT  161  137  139  169
+CONECT  162  137  138  170
+CONECT  164   88
+CONECT  165  157
+CONECT  166  159
+CONECT  167  158
+CONECT  169  161
+CONECT  170  162
+CONECT  171  185  186  191  193
+CONECT  171  195  196
+CONECT  172  187  190  193  196
+CONECT  172  253  259
+CONECT  173  186  188  189  192
+CONECT  173  194  195
+CONECT  174  188  194  257  260
+CONECT  174  459  462
+CONECT  175  182  247  248  253
+CONECT  176  180  182  184  187
+CONECT  177  115  179  181  186
+CONECT  178  181  183  188  456
+CONECT  179  107  177
+CONECT  180  107  176
+CONECT  181  177  178
+CONECT  182  175  176
+CONECT  183  178  245
+CONECT  184  176
+CONECT  185  104  107  171
+CONECT  186  171  173  177
+CONECT  187  172  176
+CONECT  188  173  174  178
+CONECT  189  106  173  469
+CONECT  190  172  266
+CONECT  191  104  171  199
+CONECT  192  106  173  201
+CONECT  193  171  172  200
+CONECT  194  173  174  474
+CONECT  195  171  173  203
+CONECT  196  171  172  204
+CONECT  198  122
+CONECT  199  191
+CONECT  200  193
+CONECT  201  192
+CONECT  203  195
+CONECT  204  196
+CONECT  205  219  220  225  227
+CONECT  205  229  230
+CONECT  206  221  224  227  230
+CONECT  207  220  222  223  226
+CONECT  207  228  229
+CONECT  208  222  228  493  496
+CONECT  209  216
+CONECT  210  214  216  218  221
+CONECT  211  149  213  215  220
+CONECT  212  215  217  222  490
+CONECT  213  141  211
+CONECT  214  141  210
+CONECT  215  211  212
+CONECT  216  209  210
+CONECT  217  212
+CONECT  218  210
+CONECT  219  138  141  205
+CONECT  220  205  207  211
+CONECT  221  206  210
+CONECT  222  207  208  212
+CONECT  223  140  207  503
+CONECT  224  206
+CONECT  225  138  205  233
+CONECT  226  140  207  235
+CONECT  227  205  206  234
+CONECT  228  207  208  508
+CONECT  229  205  207  237
+CONECT  230  205  206  238
+CONECT  232  156
+CONECT  233  225
+CONECT  234  227
+CONECT  235  226
+CONECT  237  229
+CONECT  238  230
+CONECT  239  253  254  259  261
+CONECT  239  263  264
+CONECT  240  255  258  261  264
+CONECT  241  254  256  257  260
+CONECT  241  262  263
+CONECT  242  256  262  527  530
+CONECT  243  250
+CONECT  244  248  250  252  255
+CONECT  245  183  247  249  254
+CONECT  246  249  251  256  524
+CONECT  247  175  245
+CONECT  248  175  244
+CONECT  249  245  246
+CONECT  250  243  244
+CONECT  251  246
+CONECT  252  244
+CONECT  253  172  175  239
+CONECT  254  239  241  245
+CONECT  255  240  244
+CONECT  256  241  242  246
+CONECT  257  174  241  537
+CONECT  258  240
+CONECT  259  172  239  267
+CONECT  260  174  241  269
+CONECT  261  239  240  268
+CONECT  262  241  242  542
+CONECT  263  239  241  271
+CONECT  264  239  240  272
+CONECT  266  190
+CONECT  267  259
+CONECT  268  261
+CONECT  269  260
+CONECT  271  263
+CONECT  272  264
+CONECT  273  287  288  293  295
+CONECT  273  297  298
+CONECT  274  289  292  295  298
+CONECT  274  355  361
+CONECT  275  288  290  291  294
+CONECT  275  296  297
+CONECT  276  290  296  359  362
+CONECT  277  284  349  350  355
+CONECT  278  282  284  286  289
+CONECT  279  281  283  288
+CONECT  280  283  285  290
+CONECT  281  279
+CONECT  282  278
+CONECT  283  279  280
+CONECT  284  277  278
+CONECT  285  280  347
+CONECT  286    8  278
+CONECT  287  273
+CONECT  288  273  275  279
+CONECT  289    4  274  278
+CONECT  290  275  276  280
+CONECT  291  275
+CONECT  292    4  274  368
+CONECT  293  273  301
+CONECT  294  275  303
+CONECT  295  273  274  302
+CONECT  296  275  276
+CONECT  297  273  275  305
+CONECT  298  273  274  306
+CONECT  299   19
+CONECT  301  293
+CONECT  302  295
+CONECT  303  294
+CONECT  304   24
+CONECT  305  297
+CONECT  306  298
+CONECT  307  321  322  327  329
+CONECT  307  331  332
+CONECT  308  323  326  329  332
+CONECT  308  389  395
+CONECT  309  322  324  325  328
+CONECT  309  330  331
+CONECT  310  324  330  393  396
+CONECT  311  318  383  384  389
+CONECT  312  316  318  320  323
+CONECT  313  315  317  322
+CONECT  314  317  319  324
+CONECT  315  313
+CONECT  316  312
+CONECT  317  313  314
+CONECT  318  311  312
+CONECT  319  314  381
+CONECT  320   42  312
+CONECT  321  307
+CONECT  322  307  309  313
+CONECT  323   38  308  312
+CONECT  324  309  310  314
+CONECT  325  309
+CONECT  326   38  308  402
+CONECT  327  307  335
+CONECT  328  309  337
+CONECT  329  307  308  336
+CONECT  330  309  310
+CONECT  331  307  309  339
+CONECT  332  307  308  340
+CONECT  333   53
+CONECT  335  327
+CONECT  336  329
+CONECT  337  328
+CONECT  338   58
+CONECT  339  331
+CONECT  340  332
+CONECT  341  355  356  361  363
+CONECT  341  365  366
+CONECT  342  357  360  363  366
+CONECT  342  423  429
+CONECT  343  356  358  359  362
+CONECT  343  364  365
+CONECT  344  358  364  427  430
+CONECT  345  352  417  418  423
+CONECT  346  350  352  354  357
+CONECT  347  285  349  351  356
+CONECT  348  351  353  358
+CONECT  349  277  347
+CONECT  350  277  346
+CONECT  351  347  348
+CONECT  352  345  346
+CONECT  353  348  415
+CONECT  354   76  346
+CONECT  355  274  277  341
+CONECT  356  341  343  347
+CONECT  357   72  342  346
+CONECT  358  343  344  348
+CONECT  359  276  343
+CONECT  360   72  342  436
+CONECT  361  274  341  369
+CONECT  362  276  343  371
+CONECT  363  341  342  370
+CONECT  364  343  344
+CONECT  365  341  343  373
+CONECT  366  341  342  374
+CONECT  367   87
+CONECT  368  292
+CONECT  369  361
+CONECT  370  363
+CONECT  371  362
+CONECT  372   92
+CONECT  373  365
+CONECT  374  366
+CONECT  375  389  390  395  397
+CONECT  375  399  400
+CONECT  376  391  394  397  400
+CONECT  376  457  463
+CONECT  377  390  392  393  396
+CONECT  377  398  399
+CONECT  378  392  398  461  464
+CONECT  379  386  451  452  457
+CONECT  380  384  386  388  391
+CONECT  381  319  383  385  390
+CONECT  382  385  387  392
+CONECT  383  311  381
+CONECT  384  311  380
+CONECT  385  381  382
+CONECT  386  379  380
+CONECT  387  382  449
+CONECT  388  110  380
+CONECT  389  308  311  375
+CONECT  390  375  377  381
+CONECT  391  106  376  380
+CONECT  392  377  378  382
+CONECT  393  310  377
+CONECT  394  106  376  470
+CONECT  395  308  375  403
+CONECT  396  310  377  405
+CONECT  397  375  376  404
+CONECT  398  377  378
+CONECT  399  375  377  407
+CONECT  400  375  376  408
+CONECT  401  121
+CONECT  402  326
+CONECT  403  395
+CONECT  404  397
+CONECT  405  396
+CONECT  406  126
+CONECT  407  399
+CONECT  408  400
+CONECT  409  423  424  429  431
+CONECT  409  433  434
+CONECT  410  425  428  431  434
+CONECT  410  491  497
+CONECT  411  424  426  427  430
+CONECT  411  432  433
+CONECT  412  426  432  495  498
+CONECT  413  420  485  486  491
+CONECT  414  418  420  422  425
+CONECT  415  353  417  419  424
+CONECT  416  419  421  426
+CONECT  417  345  415
+CONECT  418  345  414
+CONECT  419  415  416
+CONECT  420  413  414
+CONECT  421  416  483
+CONECT  422  144  414
+CONECT  423  342  345  409
+CONECT  424  409  411  415
+CONECT  425  140  410  414
+CONECT  426  411  412  416
+CONECT  427  344  411
+CONECT  428  140  410  504
+CONECT  429  342  409  437
+CONECT  430  344  411  439
+CONECT  431  409  410  438
+CONECT  432  411  412
+CONECT  433  409  411  441
+CONECT  434  409  410  442
+CONECT  435  155
+CONECT  436  360
+CONECT  437  429
+CONECT  438  431
+CONECT  439  430
+CONECT  440  160
+CONECT  441  433
+CONECT  442  434
+CONECT  443  457  458  463  465
+CONECT  443  467  468
+CONECT  444  459  462  465  468
+CONECT  444  525  531
+CONECT  445  458  460  461  464
+CONECT  445  466  467
+CONECT  446  460  466  529  532
+CONECT  447  454  519  520  525
+CONECT  448  452  454  456  459
+CONECT  449  387  451  453  458
+CONECT  450  453  455  460
+CONECT  451  379  449
+CONECT  452  379  448
+CONECT  453  449  450
+CONECT  454  447  448
+CONECT  455  450  517
+CONECT  456  178  448
+CONECT  457  376  379  443
+CONECT  458  443  445  449
+CONECT  459  174  444  448
+CONECT  460  445  446  450
+CONECT  461  378  445
+CONECT  462  174  444  538
+CONECT  463  376  443  471
+CONECT  464  378  445  473
+CONECT  465  443  444  472
+CONECT  466  445  446
+CONECT  467  443  445  475
+CONECT  468  443  444  476
+CONECT  469  189
+CONECT  470  394
+CONECT  471  463
+CONECT  472  465
+CONECT  473  464
+CONECT  474  194
+CONECT  475  467
+CONECT  476  468
+CONECT  477  491  492  497  499
+CONECT  477  501  502
+CONECT  478  493  496  499  502
+CONECT  479  492  494  495  498
+CONECT  479  500  501
+CONECT  480  494  500
+CONECT  481  488
+CONECT  482  486  488  490  493
+CONECT  483  421  485  487  492
+CONECT  484  487  489  494
+CONECT  485  413  483
+CONECT  486  413  482
+CONECT  487  483  484
+CONECT  488  481  482
+CONECT  489  484
+CONECT  490  212  482
+CONECT  491  410  413  477
+CONECT  492  477  479  483
+CONECT  493  208  478  482
+CONECT  494  479  480  484
+CONECT  495  412  479
+CONECT  496  208  478
+CONECT  497  410  477  505
+CONECT  498  412  479  507
+CONECT  499  477  478  506
+CONECT  500  479  480
+CONECT  501  477  479  509
+CONECT  502  477  478  510
+CONECT  503  223
+CONECT  504  428
+CONECT  505  497
+CONECT  506  499
+CONECT  507  498
+CONECT  508  228
+CONECT  509  501
+CONECT  510  502
+CONECT  511  525  526  531  533
+CONECT  511  535  536
+CONECT  512  527  530  533  536
+CONECT  513  526  528  529  532
+CONECT  513  534  535
+CONECT  514  528  534
+CONECT  515  522
+CONECT  516  520  522  524  527
+CONECT  517  455  519  521  526
+CONECT  518  521  523  528
+CONECT  519  447  517
+CONECT  520  447  516
+CONECT  521  517  518
+CONECT  522  515  516
+CONECT  523  518
+CONECT  524  246  516
+CONECT  525  444  447  511
+CONECT  526  511  513  517
+CONECT  527  242  512  516
+CONECT  528  513  514  518
+CONECT  529  446  513
+CONECT  530  242  512
+CONECT  531  444  511  539
+CONECT  532  446  513  541
+CONECT  533  511  512  540
+CONECT  534  513  514
+CONECT  535  511  513  543
+CONECT  536  511  512  544
+CONECT  537  257
+CONECT  538  462
+CONECT  539  531
+CONECT  540  533
+CONECT  541  532
+CONECT  542  262
+CONECT  543  535
+CONECT  544  536
+END
