@@ -21,7 +21,7 @@ termination, substitution, ions or finite platelets yet.
 | `mineral` | `kaolinite` | one of the names above |
 | `nx`, `ny`, `nz` | `4`, `2`, `1` | unit cell replicas |
 | `water_thickness` | `0` | extra height along c filled with water, in Angstrom (max 100) |
-| `miller` | empty | surface indices such as `0 0 1`; empty keeps the unit cell orientation |
+| `miller` | empty | surface indices such as `0 0 1`; empty or `none` keeps the unit cell orientation |
 | `layers` | `1` | number of (hkl) layers in a slab; `nz` must then be 1 |
 | `vacuum` | `20` | empty space above and below a slab, in Angstrom; `0` keeps it periodic |
 

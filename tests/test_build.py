@@ -112,6 +112,13 @@ class BuildTests(unittest.TestCase):
             cwd=work, capture_output=True, text=True)
         self.assertEqual(done.returncode, 0, done.stderr[-1500:])
 
+    def test_blank_and_placeholder_form_fields(self):
+        for miller in ("", "none", "[]", "0 0 0", None):
+            output = json.loads(run("kaolinite", "", "", "", "", pdb_path=os.devnull,
+                                    topology_path="", miller=miller, layers="", vacuum=""))
+            self.assertIsNone(output["summary"]["miller"], miller)
+            self.assertEqual(output["summary"]["atoms"], 272)
+
     def test_bad_input_returns_error(self):
         self.assertIn("error", json.loads(run("unobtainium")))
         self.assertIn("error", json.loads(run("kaolinite", nx="0")))
