@@ -119,6 +119,19 @@ class BuildTests(unittest.TestCase):
             self.assertIsNone(output["summary"]["miller"], miller)
             self.assertEqual(output["summary"]["atoms"], 272)
 
+    def test_no_loose_hydrogens(self):
+        cases = [dict(miller="001", layers=3, vacuum=25), dict(),
+                 dict(water_thickness=20), dict(mineral="brucite", miller="001")]
+        for case in cases:
+            with self.subTest(**case):
+                pdb = build_mineral(**{"mineral": "kaolinite", "nx": 4, "ny": 3, **case})["pdb"]
+                bonded = {int(line[6:11]) for line in pdb.splitlines()
+                          if line.startswith("CONECT")}
+                structure = gemmi.read_pdb_string(pdb)
+                loose = [a.serial for c in structure[0] for r in c for a in r
+                         if a.element.name == "H" and a.serial not in bonded]
+                self.assertEqual(loose, [])
+
     def test_bad_input_returns_error(self):
         self.assertIn("error", json.loads(run("unobtainium")))
         self.assertIn("error", json.loads(run("kaolinite", nx="0")))

@@ -1,6 +1,8 @@
 """Minimal strict PDB writer (element columns and CONECT records for viewers)."""
 import math
 
+import gemmi
+
 # Bonds longer than this in plain Cartesian space cross a periodic boundary.
 # Drawing them would put a stick across the whole cell.
 MAX_DRAWN_BOND = 2.6
@@ -13,9 +15,35 @@ def _element(atom):
     return name.upper()
 
 
+def _rejoin_hydrogens(atoms, cell, bonds):
+    """Return atoms with each hydrogen placed next to its partner across a boundary.
+
+    A hydrogen whose oxygen sits on the opposite side of the periodic box would
+    otherwise be drawn as a loose dot. It is moved by whole lattice vectors, so
+    the periodic structure is unchanged. The input atoms are not modified.
+    """
+    unit = gemmi.UnitCell(*cell)
+    shown = list(atoms)
+    for i, j in bonds:
+        for h, partner in ((i, j), (j, i)):
+            if _element(atoms[h]) != "H" or _element(atoms[partner]) == "H":
+                continue
+            here = gemmi.Position(atoms[h]["x"], atoms[h]["y"], atoms[h]["z"])
+            there = gemmi.Position(atoms[partner]["x"], atoms[partner]["y"],
+                                   atoms[partner]["z"])
+            a, b = unit.fractionalize(here), unit.fractionalize(there)
+            shift = [round(a.x - b.x), round(a.y - b.y), round(a.z - b.z)]
+            if any(shift):
+                moved = unit.orthogonalize(gemmi.Fractional(
+                    a.x - shift[0], a.y - shift[1], a.z - shift[2]))
+                shown[h] = dict(atoms[h], x=moved.x, y=moved.y, z=moved.z)
+    return shown
+
+
 def to_pdb(atoms, cell, bonds):
     """Return PDB text. `cell` is [a, b, c, alpha, beta, gamma] in Angstrom/degrees."""
     a, b, c, alpha, beta, gamma = cell
+    atoms = _rejoin_hydrogens(atoms, cell, bonds)
     lines = [
         "REMARK   Built with atomipy (atomipy-nanome)",
         f"CRYST1{a:9.3f}{b:9.3f}{c:9.3f}{alpha:7.2f}{beta:7.2f}{gamma:7.2f} P 1           1",

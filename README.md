@@ -4,7 +4,7 @@ Build mineral slabs with [atomipy](https://github.com/mholmboe/atomipy) as a too
 for Nanome MARA: pick a mineral, replicate the unit cell, assign MINFF atom types
 and charges, optionally add a water layer, and view the result in Nanome.
 
-**Status: 0.1.0, tested locally only. Not yet run inside MARA or Nanome.**
+**Status: 0.1.0. Tested locally and as a MARA draft tool; not yet tried in Nanome XR.**
 
 ## Minerals
 
@@ -30,6 +30,8 @@ written (PDB, plus a zip with `system.top`, `system.gro`, `em.mdp` and `min.ff`)
 Systems are limited to 30000 atoms.
 
 Bonds that cross a periodic boundary are left out of the PDB `CONECT` records.
+Hydrogens whose partner is across a boundary are shifted by a lattice vector in
+the PDB so they stay attached, which can put them just outside the cell.
 
 ## Slabs
 
@@ -57,10 +59,12 @@ atomipy-nanome kaolinite --nx 4 --ny 2 --miller "0 0 1" --layers 3 --vacuum 25
 
 1. In MARA: Tools, then Import from GitHub.
 2. Point it at `https://github.com/mholmboe/atomipy-nanome`.
-3. Use `mara_tool.py` as the script and declare its arguments.
+3. MARA drafts its own script and argument types. Replace the script with
+   `mara_tool.py` and set all eight arguments to string (the JSON tab is quickest).
+4. Test with `miller` = `0 0 1`, `layers` = `3`, `vacuum` = `25`.
 
-Whether MARA keeps the written files, and how it displays the returned PDB text,
-still has to be checked in a real account.
+A draft tested this way in MARA returned the summary, showed the PDB in the 3D
+viewer and produced the GROMACS zip.
 
 ## Tests
 
