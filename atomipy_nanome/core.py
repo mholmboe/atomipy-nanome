@@ -52,9 +52,6 @@ MAX_WATER_THICKNESS = 100.0
 def _topology_zip(atoms, box, pdb_text, path):
     """Zip a GROMACS topology, matching coordinates, em.mdp and the min.ff folder."""
     path = os.path.abspath(path)
-    # write_gmx_top(split_system=True) counts water molecules by `resnum`, which
-    # freshly solvated atoms lack. Without it every water collapses into "SOL 1".
-    atoms = [dict(a, resnum=a["molid"]) for a in atoms]
     wet = any(a.get("resname") == "SOL" for a in atoms)
     defines = FF_DEFINES + ([WATER_DEFINE] if wet else [])
     # Keep the cutoff safely below half of the shortest box length.

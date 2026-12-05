@@ -10,7 +10,7 @@ readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Michael Holmboe" }]
 requires-python = ">=3.9"
-dependencies = ["atomipy>=1.1", "numpy", "gemmi>=0.7.0"]
+dependencies = ["atomipy>=1.1.1", "numpy", "gemmi>=0.7.0"]
 
 [project.scripts]
 atomipy-nanome = "atomipy_nanome.__main__:main"

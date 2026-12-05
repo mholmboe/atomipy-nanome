@@ -31,6 +31,11 @@ class BuildTests(unittest.TestCase):
             self.assertGreater(result["summary"]["water_molecules"], 100)
             with zipfile.ZipFile(path) as archive:
                 names = archive.namelist()
+                top = archive.read("system.top").decode()
+            molecules = top.split("[ molecules ]")[1]
+            counts = dict(line.split() for line in molecules.splitlines()
+                          if line.strip() and not line.startswith(";"))
+            self.assertEqual(int(counts["SOL"]), result["summary"]["water_molecules"])
             for expected in ("system.top", "system.gro", "system.pdb", "min.ff/forcefield.itp"):
                 self.assertIn(expected, names)
 
