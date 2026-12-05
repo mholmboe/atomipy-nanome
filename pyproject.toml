@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atomipy-nanome"
+version = "0.1.0"
+description = "Build force-field-typed mineral slabs with atomipy, as a Nanome MARA tool"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Michael Holmboe" }]
+requires-python = ">=3.9"
+dependencies = ["atomipy>=1.1", "numpy", "gemmi>=0.7.0"]
+
+[project.scripts]
+atomipy-nanome = "atomipy_nanome.__main__:main"
+
+[tool.setuptools]
+packages = ["atomipy_nanome"]

@@ -1,0 +1,9 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+mineral.pdb
+mineral_gromacs.zip
+examples/*.zip
+# local drafts
+docs/
